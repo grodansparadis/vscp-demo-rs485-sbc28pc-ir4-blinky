@@ -30,3 +30,6 @@ log.*
 # Editors
 .vscode/
 *.swp
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscp-demo-rs485-sbc28pc-ir4-blinky.pdf

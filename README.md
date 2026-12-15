@@ -118,3 +118,10 @@ playing the master. See [docs/testing.md](docs/testing.md).
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-demo-rs485-sbc28pc-ir4-blinky.pdf](https://github.com/grodansparadis/vscp-demo-rs485-sbc28pc-ir4-blinky/releases/download/docs-latest/vscp-demo-rs485-sbc28pc-ir4-blinky.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
